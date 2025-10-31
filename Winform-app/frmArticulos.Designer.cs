@@ -84,7 +84,7 @@ namespace Winform_app
             this.btnAgregar.Name = "btnAgregar";
             this.btnAgregar.Size = new System.Drawing.Size(75, 23);
             this.btnAgregar.TabIndex = 7;
-            this.btnAgregar.Text = "New";
+            this.btnAgregar.Text = "Nuevo";
             this.btnAgregar.UseVisualStyleBackColor = true;
             this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
             // 
@@ -94,7 +94,7 @@ namespace Winform_app
             this.btnModificar.Name = "btnModificar";
             this.btnModificar.Size = new System.Drawing.Size(75, 23);
             this.btnModificar.TabIndex = 8;
-            this.btnModificar.Text = "Update";
+            this.btnModificar.Text = "Modificar";
             this.btnModificar.UseVisualStyleBackColor = true;
             this.btnModificar.Click += new System.EventHandler(this.btnModificar_Click);
             // 
@@ -104,14 +104,14 @@ namespace Winform_app
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Size = new System.Drawing.Size(75, 23);
             this.btnEliminar.TabIndex = 9;
-            this.btnEliminar.Text = "Delete";
+            this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = true;
             this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
             // 
             // txtFiltro
             // 
             this.txtFiltro.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFiltro.Location = new System.Drawing.Point(100, 24);
+            this.txtFiltro.Location = new System.Drawing.Point(125, 24);
             this.txtFiltro.Name = "txtFiltro";
             this.txtFiltro.Size = new System.Drawing.Size(176, 20);
             this.txtFiltro.TabIndex = 0;
@@ -124,15 +124,15 @@ namespace Winform_app
             this.lblFiltro.ForeColor = System.Drawing.Color.White;
             this.lblFiltro.Location = new System.Drawing.Point(8, 25);
             this.lblFiltro.Name = "lblFiltro";
-            this.lblFiltro.Size = new System.Drawing.Size(86, 17);
+            this.lblFiltro.Size = new System.Drawing.Size(106, 17);
             this.lblFiltro.TabIndex = 1;
-            this.lblFiltro.Text = "Code/Name:";
+            this.lblFiltro.Text = "Codigo/Nombre";
             // 
             // cbxCampo
             // 
             this.cbxCampo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cbxCampo.FormattingEnabled = true;
-            this.cbxCampo.Location = new System.Drawing.Point(56, 29);
+            this.cbxCampo.Location = new System.Drawing.Point(66, 29);
             this.cbxCampo.Name = "cbxCampo";
             this.cbxCampo.Size = new System.Drawing.Size(121, 21);
             this.cbxCampo.TabIndex = 3;
@@ -154,20 +154,20 @@ namespace Winform_app
             this.lblCampo.ForeColor = System.Drawing.Color.White;
             this.lblCampo.Location = new System.Drawing.Point(8, 30);
             this.lblCampo.Name = "lblCampo";
-            this.lblCampo.Size = new System.Drawing.Size(42, 17);
+            this.lblCampo.Size = new System.Drawing.Size(56, 17);
             this.lblCampo.TabIndex = 9;
-            this.lblCampo.Text = "Field:";
+            this.lblCampo.Text = "Campo:";
             // 
             // lblCriterio
             // 
             this.lblCriterio.AutoSize = true;
             this.lblCriterio.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCriterio.ForeColor = System.Drawing.Color.White;
-            this.lblCriterio.Location = new System.Drawing.Point(189, 30);
+            this.lblCriterio.Location = new System.Drawing.Point(199, 30);
             this.lblCriterio.Name = "lblCriterio";
-            this.lblCriterio.Size = new System.Drawing.Size(65, 17);
+            this.lblCriterio.Size = new System.Drawing.Size(57, 17);
             this.lblCriterio.TabIndex = 10;
-            this.lblCriterio.Text = "Criterion:";
+            this.lblCriterio.Text = "Criterio:";
             // 
             // txtFiltroAvanzado
             // 
@@ -183,7 +183,7 @@ namespace Winform_app
             this.btnFiltroAvanzado.Name = "btnFiltroAvanzado";
             this.btnFiltroAvanzado.Size = new System.Drawing.Size(75, 23);
             this.btnFiltroAvanzado.TabIndex = 6;
-            this.btnFiltroAvanzado.Text = "Search";
+            this.btnFiltroAvanzado.Text = "Buscar";
             this.btnFiltroAvanzado.UseVisualStyleBackColor = true;
             this.btnFiltroAvanzado.Click += new System.EventHandler(this.btnFiltroAvanzado_Click);
             // 
@@ -196,7 +196,7 @@ namespace Winform_app
             this.lblFiltroAvanzado.Name = "lblFiltroAvanzado";
             this.lblFiltroAvanzado.Size = new System.Drawing.Size(43, 17);
             this.lblFiltroAvanzado.TabIndex = 13;
-            this.lblFiltroAvanzado.Text = "Filter:";
+            this.lblFiltroAvanzado.Text = "Filtro:";
             // 
             // lblPrecio
             // 
@@ -205,13 +205,13 @@ namespace Winform_app
             this.lblPrecio.ForeColor = System.Drawing.Color.White;
             this.lblPrecio.Location = new System.Drawing.Point(50, 53);
             this.lblPrecio.Name = "lblPrecio";
-            this.lblPrecio.Size = new System.Drawing.Size(44, 17);
+            this.lblPrecio.Size = new System.Drawing.Size(48, 17);
             this.lblPrecio.TabIndex = 1;
-            this.lblPrecio.Text = "Price:";
+            this.lblPrecio.Text = "Precio";
             // 
             // txtFiltroPrecio
             // 
-            this.txtFiltroPrecio.Location = new System.Drawing.Point(100, 52);
+            this.txtFiltroPrecio.Location = new System.Drawing.Point(125, 52);
             this.txtFiltroPrecio.Name = "txtFiltroPrecio";
             this.txtFiltroPrecio.Size = new System.Drawing.Size(176, 20);
             this.txtFiltroPrecio.TabIndex = 1;
@@ -232,7 +232,7 @@ namespace Winform_app
             this.grpFiltroAvanzado.Size = new System.Drawing.Size(720, 70);
             this.grpFiltroAvanzado.TabIndex = 2;
             this.grpFiltroAvanzado.TabStop = false;
-            this.grpFiltroAvanzado.Text = "Advanced Filter";
+            this.grpFiltroAvanzado.Text = "Filtro Avanzado";
             // 
             // groupBox1
             // 
@@ -248,7 +248,7 @@ namespace Winform_app
             this.groupBox1.Size = new System.Drawing.Size(960, 311);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Articles";
+            this.groupBox1.Text = "Articulos";
             // 
             // frmArticulos
             // 

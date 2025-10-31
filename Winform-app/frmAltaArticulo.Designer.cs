@@ -82,9 +82,9 @@ namespace Winform_app
             this.lblDescripcion.ForeColor = System.Drawing.Color.White;
             this.lblDescripcion.Location = new System.Drawing.Point(65, 92);
             this.lblDescripcion.Name = "lblDescripcion";
-            this.lblDescripcion.Size = new System.Drawing.Size(83, 17);
+            this.lblDescripcion.Size = new System.Drawing.Size(82, 17);
             this.lblDescripcion.TabIndex = 2;
-            this.lblDescripcion.Text = "Description:";
+            this.lblDescripcion.Text = "Descripcion";
             // 
             // btnAceptar
             // 
@@ -92,7 +92,7 @@ namespace Winform_app
             this.btnAceptar.Name = "btnAceptar";
             this.btnAceptar.Size = new System.Drawing.Size(75, 23);
             this.btnAceptar.TabIndex = 7;
-            this.btnAceptar.Text = "Done";
+            this.btnAceptar.Text = "Aceptar";
             this.btnAceptar.UseVisualStyleBackColor = true;
             this.btnAceptar.Click += new System.EventHandler(this.btnAceptar_Click);
             // 
@@ -102,7 +102,7 @@ namespace Winform_app
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(75, 23);
             this.btnCancelar.TabIndex = 8;
-            this.btnCancelar.Text = "Cancel";
+            this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
             this.btnCancelar.Click += new System.EventHandler(this.btnCancelar_Click);
             // 
@@ -135,9 +135,9 @@ namespace Winform_app
             this.lblPrecio.ForeColor = System.Drawing.Color.White;
             this.lblPrecio.Location = new System.Drawing.Point(104, 129);
             this.lblPrecio.Name = "lblPrecio";
-            this.lblPrecio.Size = new System.Drawing.Size(44, 17);
+            this.lblPrecio.Size = new System.Drawing.Size(48, 17);
             this.lblPrecio.TabIndex = 8;
-            this.lblPrecio.Text = "Price:";
+            this.lblPrecio.Text = "Precio";
             // 
             // txtPrecio
             // 
@@ -156,7 +156,7 @@ namespace Winform_app
             this.lblCategoria.Name = "lblCategoria";
             this.lblCategoria.Size = new System.Drawing.Size(69, 17);
             this.lblCategoria.TabIndex = 9;
-            this.lblCategoria.Text = "Category:";
+            this.lblCategoria.Text = "Categoria";
             // 
             // lblMarca
             // 
@@ -166,9 +166,9 @@ namespace Winform_app
             this.lblMarca.ForeColor = System.Drawing.Color.White;
             this.lblMarca.Location = new System.Drawing.Point(98, 237);
             this.lblMarca.Name = "lblMarca";
-            this.lblMarca.Size = new System.Drawing.Size(50, 17);
+            this.lblMarca.Size = new System.Drawing.Size(47, 17);
             this.lblMarca.TabIndex = 10;
-            this.lblMarca.Text = "Brand:";
+            this.lblMarca.Text = "Marca";
             // 
             // cbxCategoria
             // 
@@ -204,9 +204,9 @@ namespace Winform_app
             this.lblUrlImagen.ForeColor = System.Drawing.Color.White;
             this.lblUrlImagen.Location = new System.Drawing.Point(19, 166);
             this.lblUrlImagen.Name = "lblUrlImagen";
-            this.lblUrlImagen.Size = new System.Drawing.Size(129, 17);
+            this.lblUrlImagen.Size = new System.Drawing.Size(133, 17);
             this.lblUrlImagen.TabIndex = 14;
-            this.lblUrlImagen.Text = "Image Link/Upload:";
+            this.lblUrlImagen.Text = "Imagen Link/Upload";
             // 
             // pbxArticulos
             // 

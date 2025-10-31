@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\W10\\Desktop\\Inventory-Management-System-main\\Inventory-Management-System-main\\inventory-management-system\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BBE240BE-5500-4D8B-96B2-D92A8291AF81}|Winform-app\\Winform-app.csproj|c:\\users\\w10\\desktop\\inventory-management-system-main\\inventory-management-system-main\\inventory-management-system\\winform-app\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBE240BE-5500-4D8B-96B2-D92A8291AF81}|Winform-app\\Winform-app.csproj|solutionrelative:winform-app\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BBE240BE-5500-4D8B-96B2-D92A8291AF81}|Winform-app\\Winform-app.csproj|c:\\users\\w10\\desktop\\inventory-management-system-main\\inventory-management-system-main\\inventory-management-system\\winform-app\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BBE240BE-5500-4D8B-96B2-D92A8291AF81}|Winform-app\\Winform-app.csproj|solutionrelative:winform-app\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -19,6 +23,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "frmArticulos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\W10\\Desktop\\Inventory-Management-System-main\\Inventory-Management-System-main\\inventory-management-system\\Winform-app\\frmArticulos.cs",
+              "RelativeDocumentMoniker": "Winform-app\\frmArticulos.cs",
+              "ToolTip": "C:\\Users\\W10\\Desktop\\Inventory-Management-System-main\\Inventory-Management-System-main\\inventory-management-system\\Winform-app\\frmArticulos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Winform-app\\frmArticulos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:22:15.483Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "frmAltaArticulo.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\W10\\Desktop\\Inventory-Management-System-main\\Inventory-Management-System-main\\inventory-management-system\\Winform-app\\frmAltaArticulo.cs",
               "RelativeDocumentMoniker": "Winform-app\\frmAltaArticulo.cs",
